@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auckland Jet Ski Rentals | Jet Ski Hire at Takapuna Beach</title>
+<meta name="description" content="Jet ski hire on Auckland's waterfront at Takapuna Boat Ramp. Ride the latest 2024 Yamaha skis from $130 for 30 minutes. No licence or experience needed — life jackets and full safety briefing included.">
+<link rel="canonical" href="https://jetskirental.co.nz/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Auckland Jet Ski Rentals | Jet Ski Hire at Takapuna Beach">
+<meta property="og:description" content="Ride the latest 2024 Yamaha jet skis off Takapuna Beach, Auckland. From $130 for 30 minutes. No licence needed, life jackets and safety briefing included.">
+<meta property="og:image" content="assets/hero-takapuna.jpg">
+<meta name="theme-color" content="#05090f">
+<style>
+@font-face{font-family:'Cabinet Grotesk';src:url('assets/fonts/cabinet-grotesk-500.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Cabinet Grotesk';src:url('assets/fonts/cabinet-grotesk-700.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Cabinet Grotesk';src:url('assets/fonts/cabinet-grotesk-800.woff2') format('woff2');font-weight:800;font-display:swap}
+@font-face{font-family:'Outfit';src:url('assets/fonts/outfit-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Outfit';src:url('assets/fonts/outfit-500.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Outfit';src:url('assets/fonts/outfit-600.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Outfit';src:url('assets/fonts/outfit-700.woff2') format('woff2');font-weight:700;font-display:swap}
+
+:root{
+  --ink:#05090f; --surface:#0b141d; --card:#101c27; --line:rgba(234,242,247,.10);
+  --text:#eaf2f7; --muted:#93a9b8;
+  --aqua:#12e0d0; --amber:#ffc248;
+  --max:1200px; --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--text);font-family:'Outfit',system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+h1,h2,h3,.disp{font-family:'Cabinet Grotesk','Outfit',sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.98}
+h1{font-size:clamp(2.9rem,7.4vw,5.6rem);font-weight:800;letter-spacing:-.02em;line-height:.94}
+h2{font-size:clamp(2rem,4.4vw,3.4rem);font-weight:800}
+h3{font-size:1.05rem;font-weight:700;letter-spacing:.02em}
+.eyebrow{font-family:'Outfit';font-size:.8rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--aqua)}
+.lead{font-size:1.08rem;color:var(--muted);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:0 26px;border-radius:10px;font-weight:700;font-size:.9rem;letter-spacing:.09em;text-transform:uppercase;transition:transform .18s ease,filter .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--amber);color:#20180a}
+.btn-primary:hover{filter:brightness(1.07)}
+.btn-ghost{border:1px solid rgba(234,242,247,.28);color:var(--text)}
+.btn-ghost:hover{border-color:var(--aqua);color:var(--aqua)}
+.btn-sm{min-height:44px;padding:0 18px;font-size:.78rem}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--ink) 86%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:11px}
+.mark{width:38px;height:38px;border-radius:9px;background:linear-gradient(150deg,var(--aqua),#0b7d8c);display:grid;place-items:center;font-family:'Cabinet Grotesk';font-weight:800;font-size:1.05rem;color:#04211f}
+.brand b{font-family:'Cabinet Grotesk';font-weight:800;font-size:1.16rem;letter-spacing:.01em;text-transform:uppercase;line-height:1}
+.brand span{display:block;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.menu{display:flex;gap:26px;align-items:center;list-style:none;font-size:.88rem;font-weight:600;color:var(--muted)}
+.menu a:hover{color:var(--text)}
+.nav .btn{flex-shrink:0}
+
+/* hero */
+.hero{position:relative;min-height:92dvh;display:flex;align-items:flex-end;overflow:hidden;padding:120px 0 64px}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.05);animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.13) translateX(-1.5%)}}
+.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,9,15,.72) 0%,rgba(5,9,15,.42) 38%,rgba(5,9,15,.93) 100%)}
+.hero .inner{position:relative;z-index:2;width:100%}
+.hero h1{max-width:17ch;margin:18px 0 20px}
+.hero h1 em{font-style:normal;color:var(--aqua)}
+.hero p.lead{color:#cfe0ea;font-size:1.12rem;max-width:56ch}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 34px}
+.trust{display:flex;flex-wrap:wrap;gap:12px}
+.trust span{font-size:.8rem;letter-spacing:.05em;color:#cfe0ea;border:1px solid rgba(234,242,247,.20);background:rgba(11,20,29,.5);border-radius:100px;padding:7px 15px;backdrop-filter:blur(6px)}
+.price-from{position:absolute;top:104px;right:22px;z-index:3;background:var(--amber);color:#20180a;border-radius:12px;padding:12px 18px;font-family:'Cabinet Grotesk';font-weight:800;text-transform:uppercase;line-height:1;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.price-from small{display:block;font-family:'Outfit';font-weight:700;font-size:.62rem;letter-spacing:.16em;margin-bottom:4px}
+.price-from b{font-size:1.9rem}
+
+/* generic section */
+section{padding:88px 0;scroll-margin-top:80px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:44px}
+.sec-head h2{margin-top:14px}
+.sec-head p{color:var(--muted);max-width:52ch}
+
+/* prices */
+.rates{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.rate{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 18px;transition:transform .2s ease,border-color .2s ease,background .2s ease}
+.rate:hover{transform:translateY(-4px);border-color:rgba(18,224,208,.42);background:#132430}
+.rate h3{color:var(--muted);font-size:.82rem;letter-spacing:.12em}
+.rate b{display:block;font-family:'Cabinet Grotesk';font-weight:800;font-size:2.1rem;margin-top:8px;color:var(--amber)}
+.rate.best{border-color:var(--aqua);background:#0f2630}
+.rate.best h3{color:var(--aqua)}
+.extras{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.extra{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.extra span{color:var(--muted);font-size:.92rem}
+.extra b{font-family:'Cabinet Grotesk';font-size:1.2rem;color:var(--text)}
+.note{margin-top:20px;font-size:.92rem;color:var(--muted);border-left:2px solid var(--aqua);padding-left:16px}
+
+/* ride */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:52px;align-items:center}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.shots img{border-radius:var(--r);height:100%;object-fit:cover}
+.shots .tall{grid-row:span 2}
+.facts{display:grid;gap:14px;margin-top:28px}
+.fact{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.fact b{display:block;font-family:'Cabinet Grotesk';text-transform:uppercase;font-size:1.02rem}
+.fact p{color:var(--muted);font-size:.94rem}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--aqua);flex-shrink:0;margin-top:8px}
+
+/* pest free */
+.pest{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pest .split{gap:44px}
+.badge{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.badge img{width:84px;height:84px;object-fit:contain}
+.badge b{font-family:'Cabinet Grotesk';font-size:1.1rem;text-transform:uppercase;display:block}
+.badge span{color:var(--muted);font-size:.9rem}
+
+/* location + faq */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:52px}
+.map{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.map .pin{padding:22px;display:grid;gap:6px}
+.map .pin b{font-family:'Cabinet Grotesk';font-size:1.15rem;text-transform:uppercase}
+.map .pin span{color:var(--muted);font-size:.94rem}
+.map iframe{width:100%;height:280px;border:0;display:block;filter:grayscale(.25) contrast(1.05)}
+.faq{display:grid;gap:12px}
+.qa{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
+.qa b{display:block;font-family:'Cabinet Grotesk';text-transform:uppercase;font-size:1rem;margin-bottom:6px}
+.qa p{color:var(--muted);font-size:.95rem}
+
+/* booking band */
+.book{background:linear-gradient(120deg,#062a33,#04121a 60%);border-top:1px solid rgba(18,224,208,.28);border-bottom:1px solid rgba(18,224,208,.28)}
+.book .inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:26px}
+.book h2{max-width:22ch}
+.book .contacts{display:grid;gap:8px;font-size:.98rem;color:#cfe0ea}
+.book .contacts a{font-weight:600}
+.book .contacts a:hover{color:var(--aqua)}
+
+footer{padding:54px 0 40px;color:var(--muted);font-size:.88rem}
+.foot{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:26px}
+
+.reveal{transition:opacity .6s ease,transform .6s ease}
+.js .reveal{opacity:0;transform:translateY(20px)}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-bg img{animation:none}.reveal,.js .reveal{opacity:1;transform:none;transition:none}}
+@media (max-width:1040px){
+  .rates{grid-template-columns:repeat(3,1fr)}
+  .extras{grid-template-columns:1fr 1fr}
+  .split,.two{grid-template-columns:1fr;gap:34px}
+}
+@media (max-width:720px){
+  .menu{display:none}
+  section{padding:66px 0}
+  .rates{grid-template-columns:1fr 1fr}
+  .extras{grid-template-columns:1fr}
+  .hero{min-height:88dvh;padding:104px 0 48px}
+  .price-from{top:auto;bottom:22px;right:22px;transform:scale(.92)}
+  .hero h1{max-width:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');</script>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="mark">AJ</span>
+      <span><b>Auckland Jet Ski</b><span>Rentals · Takapuna</span></span>
+    </a>
+    <ul class="menu">
+      <li><a href="#rates">Rates</a></li>
+      <li><a href="#ride">The ride</a></li>
+      <li><a href="#extras">Extras</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#faq">FAQs</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm" href="https://fareharbor.com/embeds/book/jetskirental/?full-items=yes&amp;flow=632564&amp;from-ssl=yes&amp;back=https%3A%2F%2Fjetskirental.co.nz%2F&amp;language=en-nz" target="_blank" rel="noopener">Book now</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"><img src="assets/hero-takapuna.jpg" alt="Jet skis moored off Takapuna Beach, Auckland, with the Takapuna skyline behind"></div>
+    <div class="price-from"><small>From</small><b>$130</b><small style="margin:6px 0 0">30 minutes</small></div>
+    <div class="wrap inner">
+      <p class="eyebrow">Takapuna Boat Ramp · Auckland</p>
+      <h1>Auckland Jet Ski <em>Rentals</em></h1>
+      <p class="lead">Ride the latest 2024 Yamaha skis off Takapuna Beach. No licence and no experience needed — every rider gets a correctly sized life jacket and a full safety briefing before you head out.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://fareharbor.com/embeds/book/jetskirental/?full-items=yes&amp;flow=632564&amp;from-ssl=yes&amp;back=https%3A%2F%2Fjetskirental.co.nz%2F&amp;language=en-nz" target="_blank" rel="noopener">Book your ski</a>
+        <a class="btn btn-ghost" href="tel:+6421401616">Call 021 401 616</a>
+      </div>
+      <div class="trust">
+        <span>No licence required</span>
+        <span>1–3 riders per ski</span>
+        <span>Life jackets provided</span>
+        <span>Pest-free Hauraki Gulf operator</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- RATES -->
+  <section id="rates">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">Rates</p>
+          <h2>Hire by the hour</h2>
+        </div>
+        <p>Straightforward pricing, one ski at a time. Longer hires work out cheaper per hour — and the 2-hour hire is the sweet spot for exploring the Hauraki Gulf.</p>
+      </div>
+      <div class="rates">
+        <div class="rate reveal"><h3>30 min</h3><b>$130</b></div>
+        <div class="rate reveal"><h3>1 hour</h3><b>$220</b></div>
+        <div class="rate reveal"><h3>1.5 hours</h3><b>$300</b></div>
+        <div class="rate best reveal"><h3>2 hours</h3><b>$400</b></div>
+        <div class="rate reveal"><h3>3 hours</h3><b>$500</b></div>
+        <div class="rate reveal"><h3>4 hours</h3><b>$600</b></div>
+        <div class="rate reveal"><h3>5 hours</h3><b>$700</b></div>
+        <div class="rate reveal"><h3>6 hours</h3><b>$800</b></div>
+        <div class="rate reveal"><h3>7 hours</h3><b>$900</b></div>
+        <div class="rate reveal"><h3>8 hours</h3><b>$990</b></div>
+      </div>
+      <div class="extras">
+        <div class="extra reveal"><span>Single kayak</span><b>$25 / hour</b></div>
+        <div class="extra reveal"><span>Double kayak</span><b>$35 / hour</b></div>
+        <div class="extra reveal"><span>Stand-up paddleboard</span><b>$25 / hour</b></div>
+      </div>
+      <p class="note">Add-on water toys — sea biscuit, wakeboard or water skis — are <b>$30 per hire</b>. All jet ski hires require a <b>$500 bond per ski</b> for security.</p>
+    </div>
+  </section>
+
+  <!-- THE RIDE -->
+  <section id="ride">
+    <div class="wrap split">
+      <div class="reveal">
+        <p class="eyebrow">The ride</p>
+        <h2>2024 Yamaha fleet, ready at the ramp</h2>
+        <p class="lead" style="margin-top:16px">We've recently updated the whole fleet to the latest 2024 Yamaha range — comfort, power, safety and a lot of fun. No experience is necessary, and our team are water sports enthusiasts who know exactly what's needed for a great day on the water.</p>
+        <div class="facts">
+          <div class="fact"><span class="dot"></span><div><b>1 to 3 people per ski</b><p>Perfect for couples, mates or the family — bring the kids along.</p></div></div>
+          <div class="fact"><span class="dot"></span><div><b>Briefing before you go</b><p>Safe operation of the ski plus New Zealand boating rules and regulations, explained simply.</p></div></div>
+          <div class="fact"><span class="dot"></span><div><b>All gear supplied</b><p>Properly sized life jacket for every rider. Bring togs, a towel and sunscreen.</p></div></div>
+        </div>
+      </div>
+      <div class="shots reveal">
+        <img class="tall" src="assets/ride-family.jpg" alt="Family riding a Yamaha jet ski at speed on the Waitematā Harbour">
+        <img src="assets/ride-social.jpg" alt="Three friends on a jet ski off Takapuna Beach, Auckland">
+        <img src="assets/ride-action.jpg" alt="Jet ski rider carving across Auckland's harbour">
+      </div>
+    </div>
+  </section>
+
+  <!-- EXTRAS -->
+  <section id="extras" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">More on the water</p>
+          <h2>Water toys for the whole crew</h2>
+        </div>
+        <p>Hire the ski, then add the toys — perfect for group days, birthdays and work outings. Group bookings welcome.</p>
+      </div>
+      <div class="extras">
+        <div class="extra reveal"><span>Banana boat</span><b>$30 / hire</b></div>
+        <div class="extra reveal"><span>Ski biscuit</span><b>$30 / hire</b></div>
+        <div class="extra reveal"><span>Wakeboard</span><b>$30 / hire</b></div>
+        <div class="extra reveal"><span>Water skis</span><b>$30 / hire</b></div>
+        <div class="extra reveal"><span>Single kayak</span><b>$25 / hour</b></div>
+        <div class="extra reveal"><span>Double kayak</span><b>$35 / hour</b></div>
+      </div>
+      <p class="note">Planning a group day? <a href="tel:+6421401616" style="color:var(--aqua)">Give us a call</a> — hire us with your friends and get a group together.</p>
+    </div>
+  </section>
+
+  <!-- PEST FREE -->
+  <section class="pest">
+    <div class="wrap split" style="align-items:center">
+      <div class="reveal">
+        <p class="eyebrow">Care for the Gulf</p>
+        <h2>Approved pest-free operator</h2>
+        <p class="lead" style="margin-top:16px">Auckland Jet Ski Rentals is a Pest-Free Warrant holder and an approved pest-free commercial operator in the Hauraki Gulf. Every customer's tour begins with an essential gear check — clothing, bags and equipment checked for seeds, soil or stowaway pests.</p>
+        <p class="lead" style="margin-top:14px">By riding with us you're helping protect treasured sanctuaries like Waiheke, Tiritiri Matangi and Kawau Island. A small step that makes a massive difference — leave only footprints.</p>
+      </div>
+      <div class="badge reveal">
+        <img src="assets/pest-free-badge.png" alt="Pest Free Warrant holder badge">
+        <div>
+          <b>Pest-Free Warrant holder</b>
+          <span>Approved pest-free commercial operator, Hauraki Gulf</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION + FAQ -->
+  <section id="location">
+    <div class="wrap two">
+      <div class="reveal">
+        <p class="eyebrow">Find us</p>
+        <h2 style="margin-bottom:18px">Takapuna Boat Ramp</h2>
+        <div class="map">
+          <div class="pin">
+            <b>Takapuna Boat Ramp</b>
+            <span>Takapuna, Auckland — on the waterfront at Takapuna Beach Reserve</span>
+            <span style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Takapuna+Boat+Ramp+Auckland" target="_blank" rel="noopener" style="color:var(--aqua);font-weight:600">Open in Google Maps →</a></span>
+          </div>
+          <iframe title="Map of Takapuna Boat Ramp" loading="lazy" src="https://www.google.com/maps?q=Takapuna+Boat+Ramp+Auckland&amp;output=embed"></iframe>
+        </div>
+      </div>
+      <div id="faq">
+        <p class="eyebrow reveal">Good to know</p>
+        <h2 class="reveal" style="margin-bottom:18px">FAQs</h2>
+        <div class="faq">
+          <div class="qa reveal"><b>Do I need a licence?</b><p>No. No licence is required to hire and ride our skis.</p></div>
+          <div class="qa reveal"><b>I've never ridden a jet ski — is that OK?</b><p>Absolutely. No experience is necessary. We run a short, easy-to-follow training session covering safe operation and NZ boating rules.</p></div>
+          <div class="qa reveal"><b>How many people fit on one ski?</b><p>Between 1 and 3 people per ski, so it works for couples, friends or families.</p></div>
+          <div class="qa reveal"><b>What's included?</b><p>A properly sized life jacket for every rider, the safety briefing, and the ski itself. Just bring togs, a towel and sunscreen.</p></div>
+          <div class="qa reveal"><b>Is there a bond?</b><p>Yes — all jet ski rentals require a $500 bond per ski for security.</p></div>
+          <div class="qa reveal"><b>Can we add water toys?</b><p>Yes. Sea biscuits, wakeboards and water skis are $30 per hire, and kayaks and paddleboards are available by the hour.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING BAND -->
+  <section class="book">
+    <div class="wrap inner">
+      <div>
+        <p class="eyebrow">Ready when you are</p>
+        <h2>Book your ski on Auckland's waterfront</h2>
+      </div>
+      <div class="contacts">
+        <a href="tel:+6421401616">021 401 616</a>
+        <a href="mailto:lutz-gerhard@xtra.co.nz">lutz-gerhard@xtra.co.nz</a>
+        <a href="https://www.facebook.com/jetskihire/" target="_blank" rel="noopener">Facebook — @jetskihire</a>
+      </div>
+      <a class="btn btn-primary" href="https://fareharbor.com/embeds/book/jetskirental/?full-items=yes&amp;flow=632564&amp;from-ssl=yes&amp;back=https%3A%2F%2Fjetskirental.co.nz%2F&amp;language=en-nz" target="_blank" rel="noopener">Book online now</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span>Auckland Jet Ski Rentals · Takapuna Boat Ramp, Auckland</span>
+      <span>Pest-Free Warrant holder · Hauraki Gulf approved operator</span>
+      <span><a href="tel:+6421401616" style="color:var(--aqua)">021 401 616</a></span>
+    </div>
+    <p style="margin-top:22px;font-size:.8rem;opacity:.7">Redesign concept by <a href="https://marinelink.co.nz" style="color:var(--aqua)">MarineLink</a> · not affiliated with or endorsed by the business.</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LocalBusiness",
+  "name":"Auckland Jet Ski Rentals",
+  "description":"Jet ski hire on Auckland's waterfront at Takapuna Boat Ramp. 2024 Yamaha fleet, no licence required, life jackets and safety briefing included.",
+  "telephone":"+6421401616",
+  "email":"lutz-gerhard@xtra.co.nz",
+  "url":"https://jetskirental.co.nz/",
+  "priceRange":"$130 - $990",
+  "areaServed":[{"@type":"City","name":"Auckland"},{"@type":"Place","name":"Hauraki Gulf"}],
+  "address":{"@type":"PostalAddress","streetAddress":"Takapuna Boat Ramp","addressLocality":"Takapuna","addressRegion":"Auckland","addressCountry":"NZ"},
+  "sameAs":["https://www.facebook.com/jetskihire/"],
+  "makesOffer":[
+    {"@type":"Offer","name":"30 minute jet ski hire","price":"130","priceCurrency":"NZD"},
+    {"@type":"Offer","name":"1 hour jet ski hire","price":"220","priceCurrency":"NZD"},
+    {"@type":"Offer","name":"2 hour jet ski hire","price":"400","priceCurrency":"NZD"},
+    {"@type":"Offer","name":"8 hour jet ski hire","price":"990","priceCurrency":"NZD"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Do I need a licence to hire a jet ski in Auckland?","acceptedAnswer":{"@type":"Answer","text":"No. No licence is required to hire and ride the jet skis."}},
+    {"@type":"Question","name":"Do I need jet ski experience?","acceptedAnswer":{"@type":"Answer","text":"No experience is necessary. Every rider gets a short training session on safe operation plus New Zealand boating rules and regulations."}},
+    {"@type":"Question","name":"How many people fit on one jet ski?","acceptedAnswer":{"@type":"Answer","text":"Between 1 and 3 people per ski."}},
+    {"@type":"Question","name":"Is there a bond for jet ski hire?","acceptedAnswer":{"@type":"Answer","text":"Yes, all jet ski rentals require a $500 bond per ski for security."}}
+  ]
+}
+</script>
+<script>
+(function(){
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.14});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>

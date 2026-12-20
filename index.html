@@ -94,6 +94,25 @@ section{padding:88px 0;scroll-margin-top:80px}
 .extra b{font-family:'Cabinet Grotesk';font-size:1.2rem;color:var(--text)}
 .note{margin-top:20px;font-size:.92rem;color:var(--muted);border-left:2px solid var(--aqua);padding-left:16px}
 
+/* sliding background bands */
+.band{position:relative;display:flex;align-items:center;min-height:520px;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);isolation:isolate}
+.band .img{position:absolute;inset:-8% -4%;background-size:cover;background-position:center;opacity:0;animation:slidefade 22s ease-in-out infinite;will-change:opacity,transform}
+.band .img:nth-child(2){animation-delay:11s}
+@keyframes slidefade{
+  0%{opacity:0;transform:scale(1.06) translate3d(-2%,0,0)}
+  10%{opacity:1}
+  45%{opacity:1;transform:scale(1.14) translate3d(2%,-1%,0)}
+  58%{opacity:0;transform:scale(1.18) translate3d(3%,-2%,0)}
+  100%{opacity:0;transform:scale(1.06) translate3d(-2%,0,0)}
+}
+.band .veil{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(5,9,15,.93) 0%,rgba(5,9,15,.66) 46%,rgba(5,9,15,.38) 100%)}
+.band .inner{position:relative;z-index:2;padding:76px 0}
+.band h2{max-width:24ch}
+.band p.lead{margin-top:14px;color:#d5e4ee}
+.band .actions{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.band .img{animation:none}.band .img:first-child{opacity:1}}
+@media (max-width:720px){.band{min-height:430px}.band .veil{background:linear-gradient(180deg,rgba(5,9,15,.74),rgba(5,9,15,.92))}}
+
 /* ride */
 .split{display:grid;grid-template-columns:1.05fr 1fr;gap:52px;align-items:center}
 .shots{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -229,6 +248,19 @@ footer{padding:54px 0 40px;color:var(--muted);font-size:.88rem}
     </div>
   </section>
 
+  <!-- SLIDING BAND 1 -->
+  <section class="band">
+    <div class="img" style="background-image:url('assets/ride-family.jpg')"></div>
+    <div class="img" style="background-image:url('assets/ride-action.jpg')"></div>
+    <div class="veil"></div>
+    <div class="wrap inner">
+      <p class="eyebrow">On the water</p>
+      <h2>Ride the Hauraki Gulf</h2>
+      <p class="lead">A 30-minute blast around the bay, or a full day out past the islands. Take a ski for two hours and you've got time to explore properly.</p>
+      <div class="actions"><a class="btn btn-primary" href="https://fareharbor.com/embeds/book/jetskirental/?full-items=yes&amp;flow=632564&amp;from-ssl=yes&amp;back=https%3A%2F%2Fjetskirental.co.nz%2F&amp;language=en-nz" target="_blank" rel="noopener">Book a ski</a></div>
+    </div>
+  </section>
+
   <!-- THE RIDE -->
   <section id="ride">
     <div class="wrap split">
@@ -247,6 +279,18 @@ footer{padding:54px 0 40px;color:var(--muted);font-size:.88rem}
         <img src="assets/ride-social.jpg" alt="Three friends on a jet ski off Takapuna Beach, Auckland">
         <img src="assets/ride-action.jpg" alt="Jet ski rider carving across Auckland's harbour">
       </div>
+    </div>
+  </section>
+
+  <!-- SLIDING BAND 2 -->
+  <section class="band">
+    <div class="img" style="background-image:url('assets/yamaha-ex.jpg')"></div>
+    <div class="img" style="background-image:url('assets/hero-takapuna.jpg')"></div>
+    <div class="veil"></div>
+    <div class="wrap inner">
+      <p class="eyebrow">The fleet</p>
+      <h2>Yamaha power, one ski or three</h2>
+      <p class="lead">2024 Yamaha skis — comfortable for a solo ride and roomy enough for three. Every hire includes a briefing and correctly sized life jackets for each rider.</p>
     </div>
   </section>
 
@@ -318,6 +362,18 @@ footer{padding:54px 0 40px;color:var(--muted);font-size:.88rem}
           <div class="qa reveal"><b>Can we add water toys?</b><p>Yes. Sea biscuits, wakeboards and water skis are $30 per hire, and kayaks and paddleboards are available by the hour.</p></div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- SLIDING BAND 3 -->
+  <section class="band">
+    <div class="img" style="background-image:url('assets/ride-social.jpg')"></div>
+    <div class="img" style="background-image:url('assets/hero-takapuna.jpg')"></div>
+    <div class="veil"></div>
+    <div class="wrap inner">
+      <p class="eyebrow">Takapuna Boat Ramp</p>
+      <h2>Minutes from Takapuna Beach</h2>
+      <p class="lead">We launch from the Takapuna Boat Ramp on Auckland's North Shore — easy to find, with the beach, cafés and parking right there at the ramp.</p>
     </div>
   </section>
 

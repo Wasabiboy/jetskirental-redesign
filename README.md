@@ -1,19 +1,61 @@
-# Auckland Jet Ski Rentals — 2026 redesign concept
+# Auckland Jet Ski Rentals
 
-A modern redesign of **jetskirental.co.nz** (Takapuna Boat Ramp, Auckland).
+Full-stack booking site for **jetskirental.co.nz** (Takapuna Boat Ramp, Auckland): React + Vite frontend, Node/Express API, Neon Postgres.
 
-**Fidelity:** all content is the business's own — the full rate card ($130 / 30 min through to $990 / 8 hours), water-toy and kayak extras, the $500 bond, the Pest-Free Hauraki Gulf operator story, Takapuna location, real phone, email and FareHarbor booking link, and their own photography.
+Replaces FareHarbor with a custom booking flow, gift cards, booking lookup, and an operator admin dashboard. Times and currency use **Pacific/Auckland** and **NZD**. Photography, self-hosted fonts, and the dark marine visual design live under `assets/`.
 
-**What the redesign changes:**
-- Dark marine palette with a single aqua accent and amber reserved for price/CTA, replacing Google-font default styling
-- Full-bleed hero using their own Takapuna Beach photograph, "from $130" price badge, and a clear booking path
-- Scannable rate ladder (10 tiers) with the 2-hour hire flagged as best value
-- "The ride" section carrying the fleet facts: 2024 Yamaha range, 1–3 riders per ski, no licence or experience needed, briefing and life jackets included
-- Pest-Free operator story given real prominence with the warrant badge
-- Location block with Google Maps and an FAQ set covering licence, experience, capacity, bond and inclusions
+## Stack
 
-**SEO improvements over the original:** welcome meta description (the original had none), Open Graph tags, canonical, semantic heading structure, plus LocalBusiness and FAQPage JSON-LD carrying the real phone, price range and Takapuna address area.
+- **Frontend:** React 19, Vite, TypeScript, React Router
+- **Backend:** Node.js, Express, TypeScript (`/api/*`)
+- **Database:** Neon Postgres via `pg` (pooled `DATABASE_URL` with SSL)
+- **Production:** `npm run build` then `npm start` — Express serves the API and the built SPA
 
-**Technical:** single static page, self-hosted fonts, no frameworks or external dependencies apart from the Google map embed and the FareHarbor booking link. Content renders without JavaScript — the scroll animation is enhancement only.
+## Setup
 
-Redesign concept by MarineLink. Not affiliated with or endorsed by the business.
+```bash
+cp .env.example .env
+# set DATABASE_URL (Neon pooled connection string), ADMIN_PASSWORD, SESSION_SECRET, PORT
+
+npm install
+npm run db:migrate
+npm run db:seed
+npm run dev          # API on :3000, Vite on :5173 (proxies /api)
+```
+
+Production:
+
+```bash
+npm run build
+npm start            # serves API + dist/client on PORT
+```
+
+## Scripts
+
+| Script | Purpose |
+| --- | --- |
+| `npm run dev` | Concurrent Vite + Express watch |
+| `npm run build` | Compile server to `dist/server` + Vite to `dist/client` |
+| `npm start` | Run production Node server |
+| `npm run db:migrate` | Apply idempotent SQL migrations |
+| `npm run db:seed` | Seed 2026 rate card, extras, settings, 4 Yamaha skis |
+| `npm test` | Vitest (availability logic + API/DB integration) |
+| `npm run typecheck` | TypeScript check for client and server |
+
+## Features
+
+- Public landing page (design/content port of the redesign) with live rates from `GET /api/catalog`
+- Booking flow (`/book` or modal) with live slots from `GET /api/availability`, gift card apply, bond breakdown, transactional `POST /api/bookings`
+- Gift cards (`/gift-cards`) via `POST /api/gift-cards`
+- Booking lookup (`/booking`) via `GET /api/bookings/:reference?email=`
+- Custom hire / contact enquiries via `POST /api/enquiries`
+- Admin (`/admin`) protected by `ADMIN_PASSWORD` (HTTP-only cookie or Bearer token)
+
+## Environment
+
+See `.env.example`:
+
+- `DATABASE_URL` — Neon pooled Postgres URL (`sslmode=require`)
+- `ADMIN_PASSWORD` — operator dashboard password (never hardcode)
+- `SESSION_SECRET` — signs the admin session cookie
+- `PORT` — listen port (default `3000`)
